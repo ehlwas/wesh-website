@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #120a0c;
+  color: #f5efe6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.display {
+  font-family: var(--font-display), "Bebas Neue", "Oswald", sans-serif;
+  text-transform: uppercase;
+  line-height: 0.86;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+}
+
+/* Warm metallic gradient on display text (hero word marks) */
+.display-ember {
+  background: linear-gradient(
+    180deg,
+    #ffd9a8 0%,
+    #f4a261 18%,
+    #e5612f 38%,
+    #c4392b 58%,
+    #8a2519 78%,
+    #4a140d 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 8px 30px rgba(196, 57, 43, 0.35));
+}
+
+.display-ember-flat {
+  background: linear-gradient(
+    180deg,
+    #f4a261 0%,
+    #e5612f 40%,
+    #c4392b 70%,
+    #8a2519 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle film grain / vignette helper */
+.vignette::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 50%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+}
